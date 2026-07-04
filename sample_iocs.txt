@@ -1,0 +1,24 @@
+THREAT INTEL ADVISORY 2026-0142 — "DustySloth" intrusion set
+------------------------------------------------------------
+Initial access observed from 185.220.101.47 and a secondary node 45.137.21.9.
+Internal pivot reached the host at 192.168.1.50 before lateral movement.
+Note: a malformed sensor logged 999.12.41.7 (likely a parser artifact, ignore).
+
+Command-and-control:
+  - http://evil-c2-server.net/gate.php  (HTTP beacon, 60s interval)
+  - https://cdn.malware-host.ru/payload.bin
+  - second-stage pulled from https://185.220.101.47/stage2
+  - IPv6 fallback beacon to 2001:db8:85a3::8a2e:370:7334
+
+Dropped files (hashes):
+  loader.exe   MD5    5d41402abc4b2a76b9719d911017c592
+  loader.exe   SHA1   da39a3ee5e6b4b0d3255bfef95601890afd80709
+  payload.bin  SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  decoy.doc    MD5    d41d8cd98f00b204e9800998ecf8427e
+
+Phishing infrastructure:
+  sender    billing@fake-bank-login.com
+  reply-to  attacker@protonmail.com
+  also seen contact-us@evil-c2-server.net
+
+Repeat C2 callback to 185.220.101.47 confirmed on three separate days.

@@ -1,0 +1,13 @@
+# Private mentoring / planning — never publish
+MENTOR-BRIEF.md
+
+# Unrelated large binaries (SHA-1 collision demo PDFs)
+shattered1.pdf
+shattered2.pdf
+
+# Local editor / tooling config
+.claude/
+
+# Python
+__pycache__/
+*.pyc
