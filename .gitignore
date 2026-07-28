@@ -11,3 +11,6 @@ shattered2.pdf
 # Python
 __pycache__/
 *.pyc
+
+# Held back until it grows into a multi-phase progression review
+phase-0-review.md
